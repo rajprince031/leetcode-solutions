@@ -26,6 +26,7 @@ Solutions are added regularly as I solve new problems.
 | [0011-container-with-most-water](https://github.com/rajprince031/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/rajprince031/leetcode-solutions/tree/master/0014-longest-common-prefix) |
 | [0035-search-insert-position](https://github.com/rajprince031/leetcode-solutions/tree/master/0035-search-insert-position) |
+| [0063-unique-paths-ii](https://github.com/rajprince031/leetcode-solutions/tree/master/0063-unique-paths-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rajprince031/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rajprince031/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rajprince031/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -143,6 +144,7 @@ Solutions are added regularly as I solve new problems.
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/rajprince031/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
+| [0063-unique-paths-ii](https://github.com/rajprince031/leetcode-solutions/tree/master/0063-unique-paths-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rajprince031/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rajprince031/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0322-coin-change](https://github.com/rajprince031/leetcode-solutions/tree/master/0322-coin-change) |
@@ -201,6 +203,7 @@ Solutions are added regularly as I solve new problems.
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/rajprince031/leetcode-solutions/tree/master/0063-unique-paths-ii) |
 | [0200-number-of-islands](https://github.com/rajprince031/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/rajprince031/leetcode-solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/rajprince031/leetcode-solutions/tree/master/3898-find-the-degree-of-each-vertex) |
