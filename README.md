@@ -137,6 +137,7 @@ Solutions are added regularly as I solve new problems.
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/rajprince031/leetcode-solutions/tree/master/0012-integer-to-roman) |
+| [0062-unique-paths](https://github.com/rajprince031/leetcode-solutions/tree/master/0062-unique-paths) |
 | [0202-happy-number](https://github.com/rajprince031/leetcode-solutions/tree/master/0202-happy-number) |
 | [3875-construct-uniform-parity-array-i](https://github.com/rajprince031/leetcode-solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/rajprince031/leetcode-solutions/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -144,6 +145,7 @@ Solutions are added regularly as I solve new problems.
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/rajprince031/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
+| [0062-unique-paths](https://github.com/rajprince031/leetcode-solutions/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/rajprince031/leetcode-solutions/tree/master/0063-unique-paths-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rajprince031/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rajprince031/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -258,4 +260,8 @@ Solutions are added regularly as I solve new problems.
 | ------- |
 | [0322-coin-change](https://github.com/rajprince031/leetcode-solutions/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/rajprince031/leetcode-solutions/tree/master/0518-coin-change-ii) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/rajprince031/leetcode-solutions/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
